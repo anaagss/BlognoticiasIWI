@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html>
+<html lang = "es">
     <head>
         <title> Nuance editorial </title>
         <meta charset="UTF-8">
-        <meta name="description" content="primera página web">
-        <meta name="keywords" content="prueba, web, test">
+        <meta name="description" content="Revista digital sobre moda">
+        <meta name="keywords" content="moda, decoración y estilo de vida">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
         <!-- Estilos + iconos -->
@@ -17,10 +17,10 @@
         <link rel="stylesheet" href="css/styles.css">
 
         <!-- Jquery -->
-        <script src="https://code.jquery.com/jquery-4.0.0.min.js" integrity="sha256OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
+        <script src="https://code.jquery.com/jquery-4.0.0.min.js" integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
 
         <!-- JS -->
-        <script type="text/javascript" src="js/main.js"></script>
+        <script type="text/javascript" src="js/main.js" defer></script>
 
     </head>
     <body>
@@ -39,28 +39,28 @@
             </div>
 
             <nav id="menu" class="menu">
-                <a href="#">Inicio</a>
-                <a href="#">Moda</a>
+                <a href="#inicio">Inicio</a>
+                <a href="#noticias">Noticias</a>
                 <a href="#">Decoración</a>
                 <a href="#">Lifestyle</a>
                 <a href="#">Sobre nosotros</a>
             </nav>
         </header>
-
-                    <!-- Hero  -->
+        <main>
+            <!-- Hero  -->
         <section id="inicio" class="hero">
             <p class="hero__etiqueta">Nº 05 · Tendencias</p>
-            <h1>Donde la moda<em> se encuentra con la arquitectura</em>”</h1>
-            <h2>Cómo el minimalismo define la nueva temporada</h2>
-            <p>La moda vuelve a sus esenciales...</p>
+            <h1>"Donde la moda <em> se encuentra con la arquitectura</em>”</h1>
+            <h3>Volúmenes, estructuras, tendencias</h3>
+            <h4>Una selección de conjuntos, hábitos y espacios para comprender la temporada.</h4>
             <img src="img/hero.jpg" alt="Descripción de la foto">
         </section>
 
-        <!-- Lo último -->
+            <!-- Lo último -->
         <section id="noticias" class="noticias">
             <div class="noticias__cabecera">
             <h2>Lo último</h2>
-            <a href="#">Ver todas las noticias →</a>
+            <a href="#noticias">Ver todas las noticias →</a>
             </div>
 
             <div class="noticias__rejilla">
@@ -70,24 +70,38 @@
                 <h3>El arte de habitar</h3>
                 <p>Ideas y claves para crear un hogar con personalidad.</p>
             </article>
-            <!-- repite el <article> para Moda y Lifestyle -->
+            
+            <article id = "moda" class="tarjeta">
+                <img src="img/moda.jpg" alt="">
+                <span class="tarjeta__categoria">Moda</span>
+                <h3>¡ALERTA: Tendencia!</h3>
+                <p>Descubre las últimas tendencias que marcan este año.</p>
+    
+            </article>
+
+            <article class="tarjeta">
+                <img src="img/lifestyle.jpg" alt="">
+                <span class="tarjeta__categoria">Lifestyle</span>
+                <h3>Vivir más despacio</h3>
+                <p>Consejos para vivir de manera más consciente y responsable.</p>
+            </article>
             </div>
         </section>
 
-        <!-- Newsletter -->
+            <!-- Newsletter -->
         <section id="newsletter" class="newsletter">
-            <h2>The Nuance Letter</h2>
+            <h2>Nuance Weekly</h2>
             <p>Tu dosis semanal de inspiración en moda, decoración y lifestyle.</p>
             <form>
             <input type="email" placeholder="Tu correo electrónico" required>
             <button type="submit">Suscribirme</button>
             </form>
         </section>
-
+        </main>
         <footer class = ""> 
             Calle de la Alegría 3, Madrid · © 2026 Nuance Editorial
         </footer>
 
-    </body>
+    
     </body>
 </html>
