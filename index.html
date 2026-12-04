@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Nuance editorial </title>
+        <meta charset="UTF-8">
+        <meta name="description" content="primera página web">
+        <meta name="keywords" content="prueba, web, test">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- Estilos + iconos -->
+        
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+        <link rel="manifest" href="/site.webmanifest">
+
+        <link rel="stylesheet" href="css/styles.css">
+
+        <!-- Jquery -->
+        <script src="https://code.jquery.com/jquery-4.0.0.min.js" integrity="sha256
+        OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
+
+        <!-- JS -->
+        <script type="text/javascript" src="js/main.js"></script>
+
+    </head>
+    <body>
+        
+        <!-- BARRA SUPERIOR DE INFORMACIÓN -->
+        <div class = ""></div>
+
+
+        <header>
+            <div class="barra">
+                <button id="btn-menu" class="btn-menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+                <a href="index.html" class="logo">NUANCE</a>
+                <button class="btn-buscar" aria-label="Buscar">🔍</button>
+            </div>
+
+            <nav id="menu" class="menu">
+                <a href="#">Inicio</a>
+                <a href="#">Moda</a>
+                <a href="#">Decoración</a>
+                <a href="#">Lifestyle</a>
+                <a href="#">Sobre nosotros</a>
+            </nav>
+        </header>
+
+                    <!-- Hero  -->
+        <section id="inicio" class="hero">
+            <p class="hero__etiqueta">Nº 05 · Tendencias</p>
+            <h1>Donde la moda<em> se encuentra con la arquitectura</em>”</h1>
+            <h2>Cómo el minimalismo define la nueva temporada</h2>
+            <p>La moda vuelve a sus esenciales...</p>
+            <img src="img/hero.jpg" alt="Descripción de la foto">
+        </section>
+
+        <!-- Lo último -->
+        <section id="noticias" class="noticias">
+            <div class="noticias__cabecera">
+            <h2>Lo último</h2>
+            <a href="#">Ver todas las noticias →</a>
+            </div>
+
+            <div class="noticias__rejilla">
+            <article class="tarjeta">
+                <img src="img/decoracion.jpg" alt="">
+                <span class="tarjeta__categoria">Decoración</span>
+                <h3>El arte de habitar</h3>
+                <p>Ideas y claves para crear un hogar con personalidad.</p>
+            </article>
+            <!-- repite el <article> para Moda y Lifestyle -->
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section id="newsletter" class="newsletter">
+            <h2>The Nuance Letter</h2>
+            <p>Tu dosis semanal de inspiración en moda, decoración y lifestyle.</p>
+            <form>
+            <input type="email" placeholder="Tu correo electrónico" required>
+            <button type="submit">Suscribirme</button>
+            </form>
+        </section>
+
+        <footer class = ""> 
+            Calle de la Alegría 3, Madrid · © 2026 Nuance Editorial
+        </footer>
+
+    </body>
