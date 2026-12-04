@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "categoria": "Moda",
+    "titulo": "¡ALERTA: Tendencia!",
+    "resumen": "Descubre las últimas tendencias que marcan este año.",
+    "imagen": "img/moda.jpg",
+    "contenido": ["Primer párrafo de la noticia.", "Segundo párrafo."]
+  },
+  {
+    "id": 2,
+    "categoria": "Lifestyle",
+    "titulo": "Vivir más despacio",
+    "resumen": "Consejos para vivir de manera más consciente.",
+    "imagen": "img/lifestyle.jpg",
+    "contenido": ["Primer párrafo.", "Segundo párrafo."]
+  }
+]
