@@ -1,312 +1,89 @@
-/* =================================
-   1. VARIABLES DE DISEÑO
-   ================================= */
-
 :root {
-    --color-crema: #F5F0E9;
-    --color-burdeos: #722438;
-    --color-negro: #211E1B;
-    --color-rosa: #EEDAD9;
-    --color-beige: #CFC3B8;
-    --color-blanco: #FFFFFF;
-
-    --fuente-logo: 'Bodoni Moda', serif;
-    --fuente-titulos: 'Playfair Display', serif;
-    --fuente-texto: 'Inter', sans-serif;
+  --fondo: #f8f3ee;
+  --rosa: #ecd9de;
+  --burdeos: #6b1f35;
+  --texto: #1c1c1c;
 }
 
-
-
-/* ESTILOS GENERALES */
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 1100px;
+  margin: 24px auto;
+  background: var(--rosa);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
 }
 
-body {
-    background-color: var(--color-crema);
-    color: var(--color-negro);
-    font-family: var(--fuente-texto);
-    line-height: 1.5;
+.hero__pagina {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  min-height: 520px;
 }
 
-h1, h2, h3 {
-    font-family: var(--fuente-titulos);
-    font-weight: 500;
+/* el "pliegue" central de la revista */
+.hero__pagina:first-child {
+  border-right: 1px solid rgba(0, 0, 0, 0.15);
 }
 
-a {
-    text-decoration: none;
-    color: inherit;
+.hero__cabecera,
+.hero__pie {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
 }
 
-img {
-    max-width: 100%;
-    height: auto;
+.hero__pie {
+  margin-top: auto;
+  padding-top: 12px;
 }
 
-/* LOGOTIPO NA */
-
-img.logo {
-    width: 100px;
-    height: auto;
-    display: block;
-    margin: 15px auto 0;
+.hero__titulo {
+  font-family: "Playfair Display", serif;
+  font-weight: 400;
+  font-size: clamp(2rem, 4.5vw, 3.5rem);
+  line-height: 1.05;
+  margin: 32px 0 16px;
 }
 
-/* NOMBRE DE LA REVISTA */
-
-a.logo {
-    font-family: var(--fuente-logo);
-    font-size: 64px;
-    font-weight: 500;
-    letter-spacing: 8px;
-    line-height: 1.1;
-    color: var(--color-negro);
-    text-decoration: none;
-    font-optical-sizing: none;
+.hero__titulo em {
+  font-style: italic;
 }
 
-/* SUBTÍTULO DE LA REVISTA */
-
-.subtitulo {
-    font-family: var(--fuente-texto);
-    font-size: 11px;
-    font-weight: 400;
-    text-align: center;
-    text-transform: uppercase;
-    letter-spacing: 4px;
-    margin-bottom: 20px;
-    margin-top: 10px;
+.hero__texto h2 {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
 }
 
-/* CABECERA */
-
-.barra {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 0 40px;
+.hero__texto p {
+  max-width: 28ch;
+  font-size: 0.95rem;
 }
 
-
-/* BOTONES DE LA CABECERA */
-
-.btn-menu, .btn-buscar {
-    background: none;
-    border: none;
-    font-size: 40px;
-    color: var(--color-negro);
-    cursor: pointer;
+.hero__recorte {
+  position: absolute;
+  right: 16px;
+  bottom: 48px;
+  width: 40%;
+  max-width: 220px;
 }
 
-.menu {
-    display: flex;
-    justify-content: space-evenly;
-    align-items: center;
-    gap: 30px;
-    margin: 0 40px;
-    padding: 15px 0;
-    border-top: 1px solid var(--color-beige);
+.hero__foto {
+  flex: 1;
+  width: 100%;
+  min-height: 300px;
+  object-fit: cover;
 }
 
-.menu a {
-    font-family: var(--fuente-texto);
-    font-size: 13px;
-    font-weight: 500;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-
-/* Efecto al pasar el ratón */
-
-.menu a:hover {
-    color: var(--color-burdeos);
-}
-
-/* Sección activa del menú */
-
-.menu a.activo {
-    color: var(--color-burdeos);
-    border-bottom: 2px solid var(--color-burdeos);
-}
-
-
-/* SECCIÓN LO ÚLTIMO */
-
-.noticias {
-    width: 100%;
-    margin: 40px auto;
-    padding: 0 40px;
-}
-
-.noticias__cabecera {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 25px;
-    border-top: 1px solid var(--color-beige);
-    padding-top: 15px;
-}
-
-.noticias__cabecera h2 {
-    font-size: 36px;
-    font-weight: 500;
-}
-
-.noticias__cabecera a {
-    font-size: 13px;
-    color: var(--color-burdeos);
-    text-transform: uppercase;
-    font-weight: 600;
-}
-
-.noticias__cabecera a:hover {
-    text-decoration: underline;
-}
-
-/* DISTRIBUCIÓN DE LAS NOTICIAS */
-
-.noticias__rejilla {
-    display:grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
-
-.tarjeta img {
-    width: 100%;
-    aspect-ratio: 7 / 5;
-    object-fit:cover;
-    display: block;
-    margin-bottom: 5px;
-}
-
-/* TEXTOS DE LAS TARJETAS */
-
-.tarjeta__categoria {
-    font-size: 14px;
-    font-weight: 600;
-    color :var(--color-burdeos);
-    text-transform: uppercase;
-}
-
-.tarjeta h3 {
-    font-size: 22px;
-    font-weight: 550;
-    margin: 4px 0;
-}
-
-.tarjeta p {
-    font-size: 14px;
-    line-height: 1.5;
-}
-
-
-/* SECCIÓN NEWSLETTER */
-
-.newsletter {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    background-color: var(--color-rosa);
-    margin: 40px;
-    padding: 25px 40px;
-    gap:40px;
-    
-}
-
-.newsletter__texto {
-    width: 50%;
-    border-right: 1px solid var(--color-burdeos);
-    padding-right: 20px;
-}
-
-
-.newsletter h2 {
-    font-size: 36px;
-    font-weight: 500;
-    font-style: italic;
-    line-height: 1.2;
-    margin-bottom: 20px;
-}
-
-.newsletter p {
-    font-size: 16px;
-    line-height: 1.4;
-}
-
-.newsletter form {
-    display: flex;
-    align-items: center;
-    flex: 1;
-    gap: 15px;
-}
-
-.newsletter input {
-    flex: 1;
-    padding:15px;
-    border: 1px solid var(--color-burdeos);
-    border-radius: 4px;
-    background-color: var(--color-crema);
-    font-family: var(--fuente-texto);
-    font-size: 14px;
-}
-
-.newsletter button {
-    padding:15px;
-    border: none;
-    border-radius: 4px;
-    background-color: var(--color-burdeos);
-    color: var(--color-crema);
-    font-family: var(--fuente-texto);
-    cursor: pointer;
-    text-transform: uppercase;
-    font-weight: 600;
-
-    
-}
-
-/* FOOTER */
-
-.footer {
-    margin: 0 40px;
-    padding: 20px 0;
-    border-top: 1px solid var(--color-beige);
-    text-align: center;
-    font-size: 12px;
-    color: var(--color-negro);
-}
-
-/*PÁGINA DE NOTICIA INDIVIDUAL*/
-
-.pagina-noticia {
-    margin: 40px
-}
-
-.volver-inicio {
-    display: inline-block;
-    color: var(--color-burdeos);
-    font-size: 14px;
-    margin-bottom: 30px;
-}
-
-#categoria-noticia{
-    font-family: var(--fuente-texto);
-    color:var(--color-burdeos);
-    font-size: 14px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 3px;
-}
-
-#categoria-noticia::after { /*::after, que genera una pequeña caja después del texto de la categoría.*/
-    content: "";
-    display: inline-block;
-    width: 50px;
-    height: 1px;
-    background-color: var(--color-burdeos);
-    margin-left: 15px;
-    vertical-align: middle;
+/* Móvil: las dos páginas una debajo de otra */
+@media (max-width: 768px) {
+  .hero { grid-template-columns: 1fr; }
+  .hero__pagina { min-height: auto; }
+  .hero__pagina:first-child { border-right: none; }
+  .hero__recorte { position: static; display: block; margin: 16px auto 0; width: 50%; }
+  .hero__foto { flex: none; height: 320px; }
 }
