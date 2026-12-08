@@ -20,7 +20,6 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
 
-
         <link rel="stylesheet" href="css/styles.css">
 
         <!-- Jquery -->
@@ -42,7 +41,7 @@
             <div class="barra">
                 <button id="btn-menu" class="btn-menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
                 <a href="index.html" class="logo">NUANCE</a>
-                <button class="btn-buscar" aria-label="Buscar">🔍</button>
+                <button class="btn-buscar" aria-label="Buscar">⌕</button>
             </div>
 
             <p class="subtitulo">Moda · Decoración · Lifestyle</p>
@@ -74,7 +73,9 @@
                     <a href="#noticias">Ver todas las noticias →</a>
                 </div>
 
-                <div class="noticias__rejilla">
+                <div class="noticias__rejilla" id="contenedor-noticias">
+
+                 <!--
                     <article class="tarjeta">
                         <img src="img/Decoración.png" alt="Decoración">
                         <span class="tarjeta__categoria">Decoración</span>
@@ -96,26 +97,31 @@
                         <h3>Vivir más despacio</h3>
                         <p>Consejos para vivir de manera más consciente y responsable.</p>
                     </article>
+
+                -->
+
                 </div>
+
             </section>
 
-                <!-- Newsletter -->
+            <!-- Newsletter -->
             <section id="newsletter" class="newsletter">
-                <h2>Nuance Weekly</h2>
-                <p>Tu dosis semanal de inspiración en moda, decoración y lifestyle.</p>
-                
+               
+                <div class="newsletter__texto">
+                    <h2>Nuance Weekly</h2>
+                    <p>Tu dosis semanal de inspiración en moda, decoración y lifestyle.</p>
+                </div>
+
                 <form>
                     <input type="email" placeholder="Tu correo electrónico" required>
                     <button type="submit">Suscribirme</button>
                 </form>
             </section>
-
         </main>
 
-        <footer class = ""> 
+        <footer class = "footer"> 
             Calle de la Alegría 3, Madrid · © 2026 Nuance Editorial
         </footer>
 
-    
     </body>
 </html>

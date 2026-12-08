@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang = "es">
+
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noticia | NUANCE</title>
+   
+
+    <!-- Estilos + iconos -->
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Jquery -->
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+
+    <!-- JS -->
+    <script src="js/noticia.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- BARRA SUPERIOR DE INFORMACIÓN -->
+
+    <div class = "">
+        <img src="img/logo.png.png" alt="Logo de NUANCE" class="logo">
+    </div>
+
+
+    <header>
+        <div class="barra">
+            <button id="btn-menu" class="btn-menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+            <a href="index.html" class="logo">NUANCE</a>
+            <button class="btn-buscar" aria-label="Buscar">⌕</button>
+         </div>
+
+            <p class="subtitulo">Moda · Decoración · Lifestyle</p>
+
+       <nav id="menu" class="menu">
+        <a href="index.html#inicio">Inicio</a>
+        <a href="index.html#noticias">Noticias</a>
+        <a href="#">Decoración</a>
+        <a href="#">Lifestyle</a>
+        <a href="#">Sobre nosotros</a>
+       </nav>
+    </header>
+
+    <!--NOTICIA INDIVIDUAL-->
+    <main class="pagina-noticia">
+
+        <a href="index.html" class="volver-inicio"> 
+            ← Volver al inicio
+        </a>
+
+        <article class="articulo">
+
+            <div class="articulo__cabezera">
+                <span id="categoria-noticia"></span>
+                <h1 id="titulo-noticia"></h1>
+                <p id="descripcion-noticia"></p>
+            </div>
+
+            <img id="imagen-noticia" alt="">
+
+            <p id="contenido-noticia"></p>
+            
+        </article>
+
+    
+
+    </main>
+
+
+</body>
+
+</html>
