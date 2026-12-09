@@ -1,18 +1,28 @@
 [
-  {
-    "id": 1,
-    "categoria": "Moda",
-    "titulo": "¡ALERTA: Tendencia!",
-    "resumen": "Descubre las últimas tendencias que marcan este año.",
-    "imagen": "img/moda.jpg",
-    "contenido": ["Primer párrafo de la noticia.", "Segundo párrafo."]
-  },
-  {
-    "id": 2,
-    "categoria": "Lifestyle",
-    "titulo": "Vivir más despacio",
-    "resumen": "Consejos para vivir de manera más consciente.",
-    "imagen": "img/lifestyle.jpg",
-    "contenido": ["Primer párrafo.", "Segundo párrafo."]
-  }
+    {
+        "id": 1,
+        "categoria": "Decoración",
+        "titulo": "El arte de habitar",
+        "imagen": "img/Decoración.png",
+        "descripcion": "Ideas y claves para crear un hogar con personalidad.",
+        "Contenido": "Aquí irá el contenido completo de la noticia."
+    },
+
+    {
+        "id": 2,
+        "categoria": "Moda",
+        "titulo": "¡ALERTA: Tendencia!",
+        "imagen": "img/Moda.png",
+        "descripcion": "Descubre las últimas tendencias que marcan este año.",
+        "contenido": "Aquí irá el contenido completo de la noticia."
+    },
+    
+    {
+        "id": 3,
+        "categoria": "Lifestyle",
+        "titulo": "Vivir más despacio",
+        "imagen": "img/lifestyle.png",
+        "descripcion": "Consejos para vivir de manera más consciente y responsable.",
+        "contenido": "Aquí irá el contenido completo de la noticia."
+    }
 ]
