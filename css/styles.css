@@ -201,7 +201,7 @@ a.logo {
 
 .hero__pie {
     margin-top: auto;
-    padding-top: 14px;
+    padding-top: 16px;
 }
 
 .hero__titulo {
@@ -209,7 +209,7 @@ a.logo {
     font-weight: 400;
     font-size: clamp(2rem, 4.5vw, 3.5rem);
     line-height: 1.05;
-    margin: 32px 0 16px;
+    margin: 72px 0 16px;
 }
 
 .hero__titulo em {
@@ -244,9 +244,9 @@ a.logo {
 .hero__recorte {
     position: absolute;
     right: 16px;
-    bottom: 48px;
-    width: 40%;
-    max-width: 220px;
+    bottom: 64px;
+    width: 58%;
+    max-width: 310px;
 }
 
 /* Fotografía principal */
@@ -255,7 +255,7 @@ a.logo {
     width: 100%;
     min-height: 300px;
     object-fit: cover;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+    
 }
 
 
