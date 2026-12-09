@@ -9,7 +9,7 @@
 
         <!-- Estilos + iconos -->
         
-        <!-- Favicon -->
+       <!-- Favicon -->
         <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
         <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png?v=2">
         <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png?v=2">
@@ -49,51 +49,81 @@
             <nav id="menu" class="menu">
                 <a href="#inicio">Inicio</a>
                 <a href="#noticias">Noticias</a>
-                <a href="#">Decoración</a>
-                <a href="#">Lifestyle</a>
+                
                 <a href="#">Sobre nosotros</a>
             </nav>
         </header>
 
         <main>
 
-            <!-- Hero  -->
-            <section id="inicio" class="hero">
-                <p class="hero__etiqueta">Nº 05 · Tendencias</p>
-                <h1>"Donde la moda <em> se encuentra con la arquitectura</em>”</h1>
-                <h3>Volúmenes, estructuras, tendencias</h3>
-                <h4>Una selección de conjuntos, hábitos y espacios para comprender la temporada.</h4>
-                <img src="img/hero.jpg" alt="Descripción de la foto">
-            </section>
-        <section id="inicio" class="hero">
+    <!-- Hero  -->
+    <section id="inicio" class="hero">
 
-            <!-- Página izquierda-->
-            <div class = "hero__pagina">
-                <div class = "hero__cabecera">
-                    <span> Nº 07 </span>
-                    <span> Tendencias </span>
-                </div>
+        <!-- Página izquierda -->
+        <div class="hero__pagina">
+            <div class="hero__cabecera">
+            <span>Nº 05</span>
+            <span>Tendencias</span>
             </div>
-            <h1 class = "hero__titulo">"Donde la moda <em>se encuentra con la arquitectura</em>"</h1>
+
+            <h1 class="hero__titulo">“Donde la moda <em>se encuentra con la arquitectura</em>”</h1>
+
             <div class="hero__texto">
-                <h2>Volúmenes, estructuras, tendencias</h2>
-                <p>Una selección de conjuntos, hábitos y espacios para comprender la temporada.</p>
+            <h2>Volúmenes, estructuras, tendencias</h2>
+            <p>Una selección de conjuntos, hábitos y espacios para comprender la temporada.</p>
             </div>
+
+            <img class="hero__recorte" src="img/hero-recorte.png" alt="Modelo sentada con abrigo negro">
+
             <div class="hero__pie">
-                <span>NUANCE</span>
-                <span>28</span>
+            <span>NUANCE</span>
+            <span>28</span>
             </div>
-            <div class="hero__pagina">
-    
-            <!-- Página derecha -->
-            <div class="hero__pagina">
-                <img class="hero__foto" src="img/hero.jpg" alt="Retrato de modelo con gafas y abrigo oscuro">
-                <div class="hero__pie">
-                    <span>NUANCE</span>
-                    <span>29</span>
+        </div>
+        <!-- Página derecha -->
+        <div class="hero__pagina">
+            <img class="hero__foto" src="img/hero.jpg" alt="Retrato de modelo con gafas y abrigo oscuro">
+            <div class="hero__pie">
+            <span>NUANCE</span>
+            <span>29</span>
+            </div>
+        </div>
+
+    </section>
+            <!-- Lo último -->
+            <section id="noticias" class="noticias">
+                <div class="noticias__cabecera">
+                    <h2>Lo último</h2>
+                    <a href="#noticias">Ver todas las noticias →</a>
                 </div>
-            </div>
-        </section>
+
+                <div class="noticias__rejilla">
+
+                    <article class="tarjeta">
+                        <img src="img/Decoración.png" alt="Decoración">
+                        <span class="tarjeta__categoria">Decoración</span>
+                        <h3>El arte de habitar</h3>
+                        <p>Ideas y claves para crear un hogar con personalidad.</p>
+                    </article>
+                    
+                    <article id = "moda" class="tarjeta">
+                        <img src="img/Moda.png" alt="Moda">
+                        <span class="tarjeta__categoria">Moda</span>
+                        <h3>¡ALERTA: Tendencia!</h3>
+                        <p>Descubre las últimas tendencias que marcan este año.</p>
+            
+                    </article>
+
+                    <article class="tarjeta">
+                        <img src="img/lifestyle.png" alt="Lifestyle">
+                        <span class="tarjeta__categoria">Lifestyle</span>
+                        <h3>Vivir más despacio</h3>
+                        <p>Consejos para vivir de manera más consciente y responsable.</p>
+                    </article>
+
+                </div>
+
+            </section>
 
             <!-- Lo último -->
             <section id="noticias" class="noticias">
@@ -140,7 +170,7 @@
                     <h2>Nuance Weekly</h2>
                     <p>Tu dosis semanal de inspiración en moda, decoración y lifestyle.</p>
                 </div>
-
+                
                 <form>
                     <input type="email" placeholder="Tu correo electrónico" required>
                     <button type="submit">Suscribirme</button>
@@ -148,7 +178,7 @@
             </section>
         </main>
 
-        <footer class = "footer"> 
+        <footer class = ""> 
             Calle de la Alegría 3, Madrid · © 2026 Nuance Editorial
         </footer>
 
