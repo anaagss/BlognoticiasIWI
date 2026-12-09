@@ -2,11 +2,6 @@ $(function () {
     const $menu = $('#menu');
     const $contenedor = $('#contenedor-noticias');
 
-    // Menú hamburguesa
-    $('#btn-menu').on('click', function () {
-        const abierto = $menu.toggleClass('abierto').hasClass('abierto');
-        $(this).attr('aria-expanded', abierto);
-    });
 
     // Desplazamiento suave
     $('a[href^="#"]').on('click', function (e) {
@@ -42,9 +37,9 @@ $(function () {
             .filter((_, el) => $(el).data('cat') === categoria)
             .addClass('activo');
 
-        const filtradas = noticias.filter(({ categoria: cat, titulo, resumen }) => {
+        const filtradas = noticias.filter(({ categoria: cat, titulo, descripcion }) => {
             const okCat = categoria === 'Todas' || cat === categoria;
-            const okTexto = `${titulo} ${resumen}`.toLowerCase().includes(texto);
+            const okTexto = `${titulo} ${descripcion}`.toLowerCase().includes(texto);
             return okCat && okTexto;
         });
 
@@ -53,13 +48,13 @@ $(function () {
             return;
         }
 
-        const html = filtradas.map(({ id, imagen, categoria: cat, titulo, resumen }) => `
+        const html = filtradas.map(({ id, imagen, categoria: cat, titulo, descripcion }) => `
             <article class="tarjeta">
                 <a href="noticia.html?id=${id}">
                     <img src="${imagen}" alt="${cat}: ${titulo}">
                     <span class="tarjeta__categoria">${cat}</span>
                     <h3>${titulo}</h3>
-                    <p>${resumen}</p>
+                    <p>${descripcion}</p>
                 </a>
             </article>
         `).join('');

@@ -3,16 +3,16 @@
         "id": 1,
         "categoria": "Decoración",
         "titulo": "El arte de habitar",
-        "imagen": "img/Decoración.png",
+        "imagen": "img/decoracion.png",
         "descripcion": "Ideas y claves para crear un hogar con personalidad.",
-        "Contenido": "Aquí irá el contenido completo de la noticia."
+        "contenido": "Aquí irá el contenido completo de la noticia."
     },
 
     {
         "id": 2,
         "categoria": "Moda",
         "titulo": "¡ALERTA: Tendencia!",
-        "imagen": "img/Moda.png",
+        "imagen": "img/moda.png",
         "descripcion": "Descubre las últimas tendencias que marcan este año.",
         "contenido": "Aquí irá el contenido completo de la noticia."
     },
@@ -24,5 +24,53 @@
         "imagen": "img/lifestyle.png",
         "descripcion": "Consejos para vivir de manera más consciente y responsable.",
         "contenido": "Aquí irá el contenido completo de la noticia."
-    }
+    },
+    {
+    "id": 4,
+    "categoria": "Decoración",
+    "titulo": "Luz cálida: el secreto de un salón acogedor",
+    "imagen": "img/Decoración.png",
+    "descripcion": "Cómo la iluminación transforma por completo una habitación.",
+    "contenido": "La iluminación es el elemento más infravalorado de la decoración. Una misma habitación puede parecer fría y apagada o cálida y envolvente solo con cambiar las bombillas y la posición de las lámparas.\n\nLa regla básica es olvidarse de la luz central única. Es mejor repartir varios puntos de luz a distintas alturas: una lámpara de pie junto al sofá, un flexo sobre la mesa auxiliar y alguna vela o luz pequeña en la estantería.\n\nElige bombillas de tono cálido, alrededor de 2700 kelvin, y añade reguladores de intensidad si puedes. Por la noche, bajar la luz es la forma más sencilla de preparar la casa para descansar."
+  },
+  {
+    "id": 5,
+    "categoria": "Moda",
+    "titulo": "El abrigo negro vuelve a mandar",
+    "imagen": "img/Moda.png",
+    "descripcion": "Una prenda atemporal que se reinventa cada invierno.",
+    "contenido": "Hay prendas que nunca se van del todo, y el abrigo negro es la prueba. Cada invierno regresa con pequeños cambios: hombros más marcados, largos hasta el tobillo o cuellos XL que enmarcan el rostro.\n\nSu mayor virtud es la versatilidad. Funciona sobre un traje, sobre unos vaqueros y una camiseta básica o sobre un vestido de noche, y siempre da un aire pulido al conjunto.\n\nAl comprarlo, fíjate en el tejido y en el corte. Una lana de buena calidad y unas proporciones que te favorezcan harán que lo uses durante muchos años, que es la mejor inversión posible."
+  },
+  {
+    "id": 6,
+    "categoria": "Lifestyle",
+    "titulo": "Rituales de la mañana para empezar con calma",
+    "imagen": "img/lifestyle.png",
+    "descripcion": "Pequeños hábitos que cambian el tono de todo el día.",
+    "contenido": "La forma en que empiezas la mañana condiciona buena parte del día. No hace falta levantarse a las cinco ni seguir una rutina complicada: bastan unos minutos dedicados a ti antes de que empiece el ruido.\n\nPuedes probar a abrir la ventana nada más despertar, beber un vaso de agua, estirar el cuerpo con suavidad o escribir tres líneas en una libreta. Lo importante es elegir gestos sencillos que de verdad te apetezca repetir.\n\nDeja el móvil fuera del dormitorio si puedes. Ganar media hora sin pantallas por la mañana es uno de los cambios más sencillos y con mejores resultados."
+  },
+  {
+    "id": 7,
+    "categoria": "Decoración",
+    "titulo": "Pequeños espacios, grandes ideas",
+    "imagen": "img/Decoración.png",
+    "descripcion": "Trucos para aprovechar al máximo cada metro cuadrado.",
+    "contenido": "Vivir en un espacio pequeño no tiene por qué ser una limitación. Con algo de planificación, un piso reducido puede resultar tan cómodo y bonito como uno grande.\n\nLos espejos amplían la sensación de profundidad, los colores claros hacen que las paredes parezcan más lejanas y los muebles con almacenaje oculto reducen el desorden visual. Aprovechar la altura con estanterías hasta el techo también ayuda mucho.\n\nPor último, apuesta por menos objetos, pero mejores. Un espacio pequeño agradece las piezas multifuncionales y los rincones despejados, donde la vista pueda descansar."
+  },
+  {
+    "id": 8,
+    "categoria": "Moda",
+    "titulo": "Burdeos: el color de la temporada",
+    "imagen": "img/Moda.png",
+    "descripcion": "Un tono intenso que ya se ve en pasarelas y en la calle.",
+    "contenido": "El burdeos se ha instalado en los armarios de esta temporada. Es un color profundo y elegante, que da calidez sin resultar estridente y que combina con casi todo.\n\nFunciona especialmente bien en accesorios como bolsos, zapatos o bufandas, donde aporta un toque de color sin necesidad de renovar el vestuario. También brilla en prendas de punto y en abrigos de lana.\n\nPara acertar, combínalo con negro, crema o beige. Si te atreves con un look completo, mezcla distintos tejidos en el mismo tono para darle profundidad al conjunto."
+  },
+  {
+    "id": 9,
+    "categoria": "Lifestyle",
+    "titulo": "Un fin de semana sin pantallas",
+    "imagen": "img/lifestyle.png",
+    "descripcion": "Una propuesta para desconectar y volver a disfrutar de lo sencillo.",
+    "contenido": "Pasamos buena parte de la vida mirando una pantalla, y a veces nos cuesta recordar qué hacíamos antes. Un fin de semana de desconexión puede ser un buen experimento para recuperar el tiempo.\n\nPrepara el plan con antelación: un libro pendiente, una receta que nunca has probado, un paseo largo o una tarde de juegos de mesa. Avisa a familiares y amigos para que sepan cómo localizarte en caso de urgencia.\n\nNo se trata de renunciar a la tecnología para siempre, sino de recordar que también existe vida fuera de ella. Muchas personas notan que duermen mejor y se sienten más tranquilas tras esa pausa."
+  }
 ]
