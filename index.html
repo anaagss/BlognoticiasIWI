@@ -26,6 +26,7 @@
         <script src="https://code.jquery.com/jquery-4.0.0.min.js" integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
 
         <!-- JS -->
+         <script src="js/menu.js" defer></script>
         <script type="text/javascript" src="js/main.js" defer></script>
 
     </head>
@@ -41,7 +42,7 @@
             <div class="barra">
                 <button id="btn-menu" class="btn-menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
                 <a href="index.html" class="logo">NUANCE</a>
-                <button class="btn-buscar" aria-label="Buscar">⌕</button>
+                <button id="btn-buscar" class="btn-buscar" aria-label="Buscar">⌕</button>
             </div>
 
             <p class="subtitulo">Moda · Decoración · Lifestyle</p>
@@ -50,7 +51,7 @@
                 <a href="#inicio">Inicio</a>
                 <a href="#noticias">Noticias</a>
                 
-                <a href="#">Sobre nosotros</a>
+                <a href="#sobrenosotros">Sobre nosotros</a>
             </nav>
         </header>
 
@@ -73,7 +74,7 @@
             <p>Una selección de conjuntos, hábitos y espacios para comprender la temporada.</p>
             </div>
 
-            <img class="hero__recorte" src="img/hero-recorte.png" alt="Modelo sentada con abrigo negro">
+            <img class="hero__recorte" src="img/modeloizq.png" alt="Modelo sentada con abrigo negro">
 
             <div class="hero__pie">
             <span>NUANCE</span>
@@ -82,7 +83,7 @@
         </div>
         <!-- Página derecha -->
         <div class="hero__pagina">
-            <img class="hero__foto" src="img/hero.jpg" alt="Retrato de modelo con gafas y abrigo oscuro">
+            <img class="hero__foto" src="img/modeloder.png" alt="Retrato de modelo con gafas y abrigo oscuro">
             <div class="hero__pie">
             <span>NUANCE</span>
             <span>29</span>
@@ -90,95 +91,53 @@
         </div>
 
     </section>
-            <!-- Lo último -->
-            <section id="noticias" class="noticias">
-                <div class="noticias__cabecera">
-                    <h2>Lo último</h2>
-                    <a href="#noticias">Ver todas las noticias →</a>
-                </div>
-
-                <div class="noticias__rejilla">
-
-                    <article class="tarjeta">
-                        <img src="img/Decoración.png" alt="Decoración">
-                        <span class="tarjeta__categoria">Decoración</span>
-                        <h3>El arte de habitar</h3>
-                        <p>Ideas y claves para crear un hogar con personalidad.</p>
-                    </article>
-                    
-                    <article id = "moda" class="tarjeta">
-                        <img src="img/Moda.png" alt="Moda">
-                        <span class="tarjeta__categoria">Moda</span>
-                        <h3>¡ALERTA: Tendencia!</h3>
-                        <p>Descubre las últimas tendencias que marcan este año.</p>
             
-                    </article>
-
-                    <article class="tarjeta">
-                        <img src="img/lifestyle.png" alt="Lifestyle">
-                        <span class="tarjeta__categoria">Lifestyle</span>
-                        <h3>Vivir más despacio</h3>
-                        <p>Consejos para vivir de manera más consciente y responsable.</p>
-                    </article>
-
-                </div>
-
-            </section>
-
-            <!-- Lo último -->
-            <section id="noticias" class="noticias">
-                <div class="noticias__cabecera">
+    <!-- Lo último -->
+        <section id="noticias" class="noticias">
+            <div class="noticias__cabecera">
                     <h2>Lo último</h2>
-                    <a href="#noticias">Ver todas las noticias →</a>
+                    <a href="#noticias" id="ver-todas">Ver todas las noticias →</a>
+            </div>
+            <div class="filtros">
+                    <button class="filtro activo" data-cat="Todas">Todas</button>
+                    <button class="filtro" data-cat="Moda">Moda</button>
+                    <button class="filtro" data-cat="Decoración">Decoración</button>
+                    <button class="filtro" data-cat="Lifestyle">Lifestyle</button>
+            </div>
+
+                <input type="search" id="buscador" class="buscador" placeholder="Buscar noticias…" aria-label="Buscar noticias">
+
+            <div class="noticias__rejilla" id="contenedor-noticias"></div>
+        </section>
+
+                
+    
+    <!-- Sobre nosotros -->
+        <section id="sobrenosotros" class="sobrenosotros">
+                <div class="sobrenosotros__texto">
+                    <h2> About us</h2>
+                    <p> Nuance es una revista de moda, que recoge las tendencias de alta costura, lo más viral de redes para que no te pierdas nada sobre moda.</p>
                 </div>
 
-                <div class="noticias__rejilla" id="contenedor-noticias">
+        </section>
 
-                 <!--
-                    <article class="tarjeta">
-                        <img src="img/Decoración.png" alt="Decoración">
-                        <span class="tarjeta__categoria">Decoración</span>
-                        <h3>El arte de habitar</h3>
-                        <p>Ideas y claves para crear un hogar con personalidad.</p>
-                    </article>
-                    
-                    <article id = "moda" class="tarjeta">
-                        <img src="img/Moda.png" alt="Moda">
-                        <span class="tarjeta__categoria">Moda</span>
-                        <h3>¡ALERTA: Tendencia!</h3>
-                        <p>Descubre las últimas tendencias que marcan este año.</p>
-            
-                    </article>
-
-                    <article class="tarjeta">
-                        <img src="img/lifestyle.png" alt="Lifestyle">
-                        <span class="tarjeta__categoria">Lifestyle</span>
-                        <h3>Vivir más despacio</h3>
-                        <p>Consejos para vivir de manera más consciente y responsable.</p>
-                    </article>
-
-                -->
-
-                </div>
-
-            </section>
-
-            <!-- Newsletter -->
-            <section id="newsletter" class="newsletter">
+    <!-- Newsletter -->
+        <section id="newsletter" class="newsletter">
                
                 <div class="newsletter__texto">
                     <h2>Nuance Weekly</h2>
-                    <p>Tu dosis semanal de inspiración en moda, decoración y lifestyle.</p>
+                    <p>Nuance es una revista digital de moda, decoración y estilo de vida. Reunimos las tendencias de la alta costura y lo más comentado en redes para que no te pierdas nada de lo que marca la temporada.</p>
                 </div>
                 
                 <form>
                     <input type="email" placeholder="Tu correo electrónico" required>
                     <button type="submit">Suscribirme</button>
                 </form>
+                <p id="mensaje-newsletter" class="newsletter__mensaje"></p>
             </section>
         </main>
 
-        <footer class = ""> 
+        <footer class = "footer"> 
             Calle de la Alegría 3, Madrid · © 2026 Nuance Editorial
         </footer>
 

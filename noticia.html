@@ -21,6 +21,7 @@
     <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 
     <!-- JS -->
+    <script src="js/menu.js" defer></script>
     <script src="js/noticia.js" defer></script>
 
 </head>
@@ -44,11 +45,12 @@
             <p class="subtitulo">Moda · Decoración · Lifestyle</p>
 
        <nav id="menu" class="menu">
-        <a href="index.html#inicio">Inicio</a>
-        <a href="index.html#noticias">Noticias</a>
-        <a href="#">Decoración</a>
-        <a href="#">Lifestyle</a>
-        <a href="#">Sobre nosotros</a>
+            <a href="index.html#inicio">Inicio</a>
+            <a href="index.html#noticias">Noticias</a>
+            <a href="index.html?cat=Moda">Moda</a>
+            <a href="index.html?cat=Decoración">Decoración</a>
+            <a href="index.html?cat=Lifestyle">Lifestyle</a>
+            <a href="index.html#sobrenosotros">Sobre nosotros</a>
        </nav>
     </header>
 
@@ -61,7 +63,7 @@
 
         <article class="articulo">
 
-            <div class="articulo__cabezera">
+            <div class="articulo__cabecera">
                 <span id="categoria-noticia"></span>
                 <h1 id="titulo-noticia"></h1>
                 <p id="descripcion-noticia"></p>
@@ -79,5 +81,8 @@
 
 
 </body>
+<footer class="footer">
+    Calle de la Alegría 3, Madrid · © 2026 Nuance Editorial
+</footer>
 
 </html>
