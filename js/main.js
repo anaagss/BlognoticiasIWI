@@ -30,6 +30,7 @@ $(function () {
     let noticias = [];
     let categoria = new URLSearchParams(location.search).get('cat') || 'Todas';
     let texto = '';
+    let mostrarTodas = false;
 
     const actualizarVista = () => {
         $('.filtro')
@@ -48,7 +49,11 @@ $(function () {
             return;
         }
 
-        const html = filtradas.map(({ id, imagen, categoria: cat, titulo, descripcion }) => `
+        const visibles = mostrarTodas ? filtradas : filtradas.slice(0, 3);
+        $('#ver-todas')
+            .toggle(filtradas.length > 3)
+            .text(mostrarTodas ? 'Ver menos ↑' : 'Ver todas las noticias →');
+        const html = visibles.map(({ id, imagen, categoria: cat, titulo, descripcion }) => `
             <article class="tarjeta">
                 <a href="noticia.html?id=${id}">
                     <img src="${imagen}" alt="${cat}: ${titulo}">
@@ -86,6 +91,11 @@ $(function () {
 
     $('#buscador').on('input', function () {
         texto = $(this).val().toLowerCase().trim();
+        actualizarVista();
+    });
+    $('#ver-todas').on('click', function (e) {
+        e.preventDefault();
+        mostrarTodas = !mostrarTodas;
         actualizarVista();
     });
 });
