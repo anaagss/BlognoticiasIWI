@@ -178,6 +178,8 @@ a.logo {
     min-height: 600px;
     padding: 36px 40px 28px;
     background: var(--rosa);
+    overflow: hidden;
+
 }
 
 /* Sombra del pliegue central */
@@ -247,6 +249,7 @@ a.logo {
     bottom: 64px;
     width: 58%;
     max-width: 310px;
+    clip-path: inset(0 5% 0 0);
 }
 
 /* Fotografía principal */
@@ -255,6 +258,7 @@ a.logo {
     width: 100%;
     min-height: 300px;
     object-fit: cover;
+    clip-path: inset(0 0 0 6%);
     
 }
 
