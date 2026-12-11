@@ -206,6 +206,17 @@ a.logo {
     padding: 36px 48px 24px;
 }
 
+/* Sombra del pliegue central */
+.hero__pagina:first-child {
+    background: linear-gradient(to left, rgba(0, 0, 0, 0.14), transparent 12%), var(--rosa);
+}
+
+.hero__pagina:last-child {
+    padding: 28px;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.13), transparent 12%), var(--rosa);
+
+}
+
 /* Etiquetas pequeñas: Nº, Tendencias, NUANCE, página... */
 .hero__cabecera,
 .hero__pie {
@@ -326,8 +337,6 @@ a.logo {
     object-fit: contain;
     object-position: center bottom;
     filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.22));
-    /* Si la quieres en blanco y negro, quita las barras de la línea siguiente: */
-    /* filter: grayscale(100%) drop-shadow(0 8px 14px rgba(0, 0, 0, 0.22)); */
 }
 
 .hero__figura figcaption {
@@ -794,9 +803,6 @@ footer,
         padding: 0 24px;
     }
 
-    #imagen-noticia {
-        height: 260px;
-    }
 }
 
 /* Móvil pequeño */
