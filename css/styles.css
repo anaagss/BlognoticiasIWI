@@ -1,5 +1,6 @@
 /* =================================
    1. VARIABLES DE DISEÑO
+   Solo 2 tipografías: Playfair Display (títulos) e Inter (texto)
    ================================= */
 :root {
     --crema: #f5f0e9;
@@ -9,7 +10,6 @@
     --beige: #cfc3b8;
     --blanco: #ffffff;
 
-    --fuente-logo: 'Bodoni Moda', serif;
     --fuente-titulos: 'Playfair Display', serif;
     --fuente-texto: 'Inter', sans-serif;
 }
@@ -61,12 +61,11 @@ img.logo {
 
 /* Nombre de la revista */
 a.logo {
-    font-family: var(--fuente-logo);
+    font-family: var(--fuente-titulos);
     font-size: clamp(38px, 8vw, 64px);
     font-weight: 500;
     letter-spacing: 0.12em;
     line-height: 1.1;
-    font-optical-sizing: none;
 }
 
 /* Subtítulo */
@@ -75,7 +74,7 @@ a.logo {
     font-weight: 400;
     text-align: center;
     text-transform: uppercase;
-    letter-spacing: 0.35em;
+    letter-spacing: 0.3em;
     margin: 10px 0 22px;
 }
 
@@ -89,12 +88,13 @@ a.logo {
     padding: 0 40px;
 }
 
-/* Botones de menú y búsqueda */
+/* Botones de menú y búsqueda (el menú se ve en todos los tamaños) */
 .btn-menu,
 .btn-buscar {
     background: none;
     border: none;
-    font-size: 36px;
+    font-size: 34px;
+    line-height: 1;
     color: var(--negro);
     cursor: pointer;
     transition: color 0.2s;
@@ -103,11 +103,6 @@ a.logo {
 .btn-menu:hover,
 .btn-buscar:hover {
     color: var(--burdeos);
-}
-
-/* El botón hamburguesa solo se ve en móvil */
-.btn-menu {
-    visibility: hidden;
 }
 
 /* Buscador (se despliega con jQuery) */
@@ -126,9 +121,11 @@ a.logo {
 
 /* =================================
    4. MENÚ DE NAVEGACIÓN
+   Cerrado por defecto en todos los tamaños.
+   Se abre con el botón ☰ (js/menu.js añade la clase "abierto")
    ================================= */
 .menu {
-    display: flex;
+    display: none;
     justify-content: space-evenly;
     align-items: center;
     gap: 30px;
@@ -138,11 +135,21 @@ a.logo {
     border-top: 1px solid var(--beige);
 }
 
+.menu.abierto {
+    display: flex;
+    animation: desplegar 0.25s ease;
+}
+
+@keyframes desplegar {
+    from { opacity: 0; transform: translateY(-8px); }
+    to   { opacity: 1; transform: none; }
+}
+
 .menu a {
     font-size: 13px;
     font-weight: 500;
     text-transform: uppercase;
-    letter-spacing: 0.1em;
+    letter-spacing: 0.12em;
     padding-bottom: 4px;
     border-bottom: 2px solid transparent;
     transition: color 0.2s, border-color 0.2s;
@@ -159,11 +166,13 @@ a.logo {
    5. HERO - REVISTA ABIERTA
    ================================= */
 .hero {
+    position: relative;
     display: grid;
     grid-template-columns: 1fr 1fr;
     max-width: 1120px;
     margin: 24px auto;
     border-radius: 4px;
+    background: var(--rosa);
     box-shadow:
         0 2px 0 #e0c9cf,
         0 4px 0 #f1e4e7,
@@ -171,45 +180,67 @@ a.logo {
         0 24px 30px -10px rgba(0, 0, 0, 0.35);
 }
 
+/* Pliegue central: va POR ENCIMA de las fotos, así nunca queda tapado */
+.hero::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 80px;
+    transform: translateX(-50%);
+    background: linear-gradient(to right,
+        transparent,
+        rgba(0, 0, 0, 0.14) 38%,
+        rgba(0, 0, 0, 0.24) 50%,
+        rgba(0, 0, 0, 0.14) 62%,
+        transparent);
+    pointer-events: none;
+    z-index: 3;
+}
+
 .hero__pagina {
-    position: relative;
     display: flex;
     flex-direction: column;
-    min-height: 600px;
-    padding: 36px 40px 28px;
-    background: var(--rosa);
+    min-height: 660px;
+    padding: 36px 48px 24px;
 }
 
-/* Sombra del pliegue central */
-.hero__pagina:first-child {
-    background: linear-gradient(to left, rgba(0, 0, 0, 0.14), transparent 12%), var(--rosa);
-}
-
-.hero__pagina:last-child {
-    padding: 28px;
-    background: linear-gradient(to right, rgba(0, 0, 0, 0.13), transparent 12%), var(--rosa);
-}
-
+/* Etiquetas pequeñas: Nº, Tendencias, NUANCE, página... */
 .hero__cabecera,
 .hero__pie {
     display: flex;
     justify-content: space-between;
-    font-size: 0.75rem;
+    font-size: 0.7rem;
+    font-weight: 500;
     letter-spacing: 0.18em;
     text-transform: uppercase;
 }
 
+.hero__pagina:last-child .hero__cabecera {
+    justify-content: flex-end;
+}
+
 .hero__pie {
-    margin-top: auto;
-    padding-top: 16px;
+    margin-top: 18px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(114, 36, 56, 0.35);
+}
+
+/* Página izquierda */
+.hero__kicker {
+    margin-top: 36px;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
 }
 
 .hero__titulo {
-    font-family: var(--fuente-titulos);
     font-weight: 400;
-    font-size: clamp(2rem, 4.5vw, 3.5rem);
-    line-height: 1.05;
-    margin: 72px 0 16px;
+    font-size: clamp(2rem, 3.6vw, 3.1rem);
+    line-height: 1.08;
+    margin: 14px 0 20px;
 }
 
 .hero__titulo em {
@@ -219,16 +250,16 @@ a.logo {
 
 .hero__texto h2 {
     font-family: var(--fuente-texto);
-    font-size: 0.85rem;
+    font-size: 0.72rem;
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.14em;
-    margin-bottom: 10px;
+    margin-bottom: 8px;
 }
 
 .hero__texto p {
-    max-width: 34ch;
-    font-size: 1rem;
+    max-width: 36ch;
+    font-size: 0.95rem;
 }
 
 .hero__texto::after {
@@ -237,25 +268,74 @@ a.logo {
     width: 44px;
     height: 1px;
     background: var(--burdeos);
-    margin-top: 28px;
+    margin-top: 24px;
 }
 
-/* Imagen recortada */
+/* Parte baja: lema a la izquierda y foto recortada a la derecha */
+.hero__inferior {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 20px;
+    margin-top: auto;
+    padding-top: 24px;
+}
+
+.hero__cita {
+    max-width: 12ch;
+    font-family: var(--fuente-titulos);
+    font-size: 1.5rem;
+    font-style: italic;
+    line-height: 1.25;
+    color: var(--burdeos);
+}
+
+.hero__edicion {
+    display: block;
+    margin-top: 22px;
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+/* La foto recortada queda dentro del margen de la página: no toca el pliegue */
 .hero__recorte {
-    position: absolute;
-    right: 16px;
-    bottom: 64px;
-    width: 58%;
-    max-width: 310px;
+    width: 42%;
+    max-width: 220px;
+    max-height: 260px;
+    object-fit: contain;
+    filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.25));
 }
 
-/* Fotografía principal */
-.hero__foto {
+/* Página derecha.
+   Las fotos recortadas (PNG con fondo transparente) se ajustan con "contain"
+   y llevan sombra que sigue la silueta (drop-shadow), no un rectángulo */
+.hero__figura {
+    display: flex;
+    flex-direction: column;
     flex: 1;
+    min-height: 420px;
+    margin-top: 20px;
+}
+
+.hero__foto {
+    flex: 1 1 0;
+    min-height: 0;
     width: 100%;
-    min-height: 300px;
-    object-fit: cover;
-    
+    object-fit: contain;
+    object-position: center bottom;
+    filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.22));
+    /* Si la quieres en blanco y negro, quita las barras de la línea siguiente: */
+    /* filter: grayscale(100%) drop-shadow(0 8px 14px rgba(0, 0, 0, 0.22)); */
+}
+
+.hero__figura figcaption {
+    margin-top: 14px;
+    text-align: center;
+    font-family: var(--fuente-titulos);
+    font-size: 1rem;
+    font-style: italic;
 }
 
 
@@ -285,7 +365,7 @@ a.logo {
     font-size: 13px;
     font-weight: 600;
     text-transform: uppercase;
-    letter-spacing: 0.06em;
+    letter-spacing: 0.08em;
     color: var(--burdeos);
 }
 
@@ -309,7 +389,7 @@ a.logo {
     color: var(--burdeos);
     font: 500 13px var(--fuente-texto);
     text-transform: uppercase;
-    letter-spacing: 0.06em;
+    letter-spacing: 0.08em;
     cursor: pointer;
     transition: background 0.2s, color 0.2s;
 }
@@ -349,9 +429,9 @@ a.logo {
 }
 
 .tarjeta__categoria {
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 600;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.12em;
     color: var(--burdeos);
     text-transform: uppercase;
 }
@@ -381,20 +461,6 @@ a.logo {
 /* =================================
    7. SOBRE NOSOTROS
    ================================= */
-.nosotros {
-    max-width: 700px;
-    margin: 64px auto;
-    padding: 0 24px;
-    text-align: center;
-}
-
-.nosotros h2 {
-    font-size: 34px;
-    margin-bottom: 12px;
-}
-/* =================================
-   SOBRE NOSOTROS
-   ================================= */
 .sobrenosotros {
     max-width: 1120px;
     margin: 64px auto;
@@ -414,7 +480,6 @@ a.logo {
     margin-bottom: 20px;
 }
 
-/* Línea decorativa bajo el título */
 .sobrenosotros h2::after {
     content: "";
     display: block;
@@ -428,6 +493,7 @@ a.logo {
     font-size: 1.05rem;
     line-height: 1.8;
 }
+
 
 /* =================================
    8. NEWSLETTER
@@ -536,10 +602,10 @@ a.logo {
 
 #categoria-noticia {
     color: var(--burdeos);
-    font-size: 14px;
+    font-size: 13px;
     font-weight: 600;
     text-transform: uppercase;
-    letter-spacing: 3px;
+    letter-spacing: 0.2em;
 }
 
 #categoria-noticia::after {
@@ -566,27 +632,29 @@ a.logo {
 }
 
 #imagen-noticia {
-    width: 100%;
-    height: 450px;
-    object-fit: cover;
     display: block;
-    margin-bottom: 40px;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 75vh;
+    margin: 0 auto 40px;
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
 }
 
+/* Texto de lectura en Inter (más cómodo que una serif en párrafos largos) */
 #contenido-noticia {
-    max-width: 760px;
+    max-width: 720px;
     margin: 0 auto;
-    font-family: var(--fuente-titulos);
-    font-size: 19px;
-    line-height: 1.8;
+    font-size: 18px;
+    line-height: 1.85;
     white-space: pre-line;
 }
 
 /* Letra capitular */
 #contenido-noticia::first-letter {
-    font-size: 80px;
-    font-weight: 600;
+    font-family: var(--fuente-titulos);
+    font-size: 78px;
+    font-weight: 500;
     color: var(--burdeos);
     float: left;
     line-height: 0.9;
@@ -595,13 +663,13 @@ a.logo {
 
 /* Noticias relacionadas */
 .articulo h2 {
-    max-width: 760px;
+    max-width: 720px;
     margin: 48px auto 8px;
     font-size: 26px;
 }
 
 .relacionadas {
-    max-width: 760px;
+    max-width: 720px;
     margin: 0 auto;
     padding-left: 20px;
 }
@@ -625,7 +693,7 @@ footer,
     border-top: 1px solid var(--beige);
     text-align: center;
     font-size: 12px;
-    letter-spacing: 0.1em;
+    letter-spacing: 0.12em;
     text-transform: uppercase;
 }
 
@@ -635,6 +703,13 @@ footer,
    ================================= */
 
 /* Tablet */
+@media (max-width: 1000px) {
+    .hero__pagina {
+        min-height: 600px;
+        padding: 28px 28px 20px;
+    }
+}
+
 @media (max-width: 900px) {
     .noticias__rejilla {
         grid-template-columns: repeat(2, 1fr);
@@ -653,20 +728,12 @@ footer,
         padding: 0 16px;
     }
 
-    .btn-menu {
-        visibility: visible;
-    }
-
+    /* El menú pasa a columna */
     .menu {
-        display: none;
         flex-direction: column;
         gap: 0;
         margin: 0 24px;
         padding: 0;
-    }
-
-    .menu.abierto {
-        display: flex;
     }
 
     .menu a {
@@ -676,28 +743,31 @@ footer,
         border-bottom: 1px solid var(--beige);
     }
 
+    /* La revista pasa a una sola página y se quita el pliegue */
     .hero {
         grid-template-columns: 1fr;
     }
 
-    .hero__pagina,
-    .hero__pagina:first-child,
-    .hero__pagina:last-child {
-        min-height: auto;
-        padding: 28px 24px;
-        background: var(--rosa);
+    .hero::after {
+        display: none;
     }
 
-    .hero__recorte {
-        position: static;
-        display: block;
-        margin: 16px auto 0;
-        width: 50%;
+    .hero__pagina {
+        min-height: auto;
+        padding: 28px 24px;
+    }
+
+    .hero__pagina:last-child {
+        border-top: 1px solid rgba(114, 36, 56, 0.2);
+    }
+
+    .hero__figura {
+        min-height: 0;
     }
 
     .hero__foto {
         flex: none;
-        height: 320px;
+        height: 380px;
         min-height: 0;
     }
 
@@ -715,16 +785,17 @@ footer,
         width: 100%;
     }
 
+    .sobrenosotros {
+        margin: 40px 24px;
+        padding: 40px 0;
+    }
+
     .pagina-noticia {
         padding: 0 24px;
     }
 
     #imagen-noticia {
         height: 260px;
-    }
-    .sobrenosotros {
-        margin: 40px 24px;
-        padding: 40px 0;
     }
 }
 
@@ -736,5 +807,9 @@ footer,
 
     .noticias__cabecera h2 {
         font-size: 30px;
+    }
+
+    .hero__recorte {
+        width: 46%;
     }
 }
