@@ -3,9 +3,10 @@
         "id": 1,
         "categoria": "Decoración",
         "titulo": "El arte de habitar",
-        "imagen": "img/decoracion.png",
+        "imagen": "img/interior.jpg",
+        "posicion": "center 25%",
         "descripcion": "Ideas y claves para crear un hogar con personalidad.",
-        "contenido": "Aquí irá el contenido completo de la noticia."
+        "contenido": "Un hogar con personalidad no se define por seguir tendencias, sino por reflejar tu historia, tus gustos y tu forma de vivir, combinando emoción, memoria y cuidado en cada detalle\n\n Según la psicología ambiental, tu vivienda transmite tu estado emocional y tus valores, por lo que diseñar desde esta perspectiva es una herramienta de autoconocimiento.\n\n Si eres extrovertido, opta por espacios apertura y reunión; si prefieres la calma, busca entornos controlados y serenos. Por otro lado identifica tus pasiones, recuerdos y valores. Pregúntate qué te inspira y cómo quieres que tu espacio te represente. \n\n El diseño contemporáneo ha desplazado el foco desde la estética de escaparate hacia una visión humanista del hogar, donde el espacio actúa como refugio emocional y expresión vital. Cuando eliges desde el carácter, aceptas que tu casa no será universalmente aprobada. Y ahí reside su fuerza. \n\n Recuerda: la personalidad se construye con paciencia y coherencia y un hogar con personalidad es el resultado de escuchar a tu propia historia y traducirla en un espacio vivo. "
     },
 
     {
@@ -13,8 +14,9 @@
         "categoria": "Moda",
         "titulo": "¡ALERTA: Tendencia!",
         "imagen": "img/moda.png",
+        "posicion": "center 25%",
         "descripcion": "Descubre las últimas tendencias que marcan este año.",
-        "contenido": "Aquí irá el contenido completo de la noticia."
+        "contenido": "El granate, tono situado entre el rojo profundo y púrpura, se ha consolidado como un “neoneutro” sofisticado y versátil, presente tanto en cada armario cápsula, como en pasarelas, street style y armarios de lujo.\n\nSu dualidad —fácil de combinar y con carácter— lo convierte en una pieza “imprescindible” del armario contemporáneo, apta para oficina, eventos o looks diarios. De hecho, firmas como Saint Laurent, Gucci, Ferragamo, Prada o Bottega Veneta confían en él como uno de sus imprescindibles en prendas sencillas y tejidos de calidad.\n\n ¿Cómo combinarlo?\n Granate y denim:\nHace que el granate resulte mucho más desenfadado y juvenil, y por eso nos encanta, es una mezcla muy popular en el street style de París y Copenhague y sigue siendo una de las mejores opciones para el día a día.\n\n Granate y mantequilla: \nEl amarillo mantequilla sigue siendo uno de los protagonistas favoritos de las amantes del menos es más y combina muy bien con el granate. Mientras el tono claro aporta luz, el granate equilibra el conjunto."
     },
     
     {
@@ -22,30 +24,35 @@
         "categoria": "Lifestyle",
         "titulo": "Vivir más despacio",
         "imagen": "img/lifestyle.png",
+        "posicion": "center 25%",
         "descripcion": "Consejos para vivir de manera más consciente y responsable.",
-        "contenido": "Aquí irá el contenido completo de la noticia."
-    },
+        "contenido": "Vivir consciente implica conocerse a sí mismo, reconocer las propias cualidades y limitaciones, y ser consciente de las circunstancias y relaciones en las que se está inmerso. \n\n  La conciencia se desarrolla con práctica diaria. Empieza por pequeños cambios, el observar tus hábitos y patrones y así  identificar áreas donde puedes mejorar tu atención, por ejemplo: \n 1. Presta atención a tus sentidos,\n en pequeños momentos intenta percibir el olor del café, la luz que incide en tu cara por la mañana, la textura de la ropa, ... \n 2. Escanea  tu cuerpo \n percibe aquellos músculos tensos o sensaciones y usa la respiración para reconectar contigo mismo. \n Ser más consciente no es un cambio instantáneo, sino un hábito que se construye, ser más consciente significa prestar atención plena al presente, a tus sentidos y a tus acciones, sin juzgar, para mejorar tu bienestar y tu calidad de vida.  "
+        
+      },
     {
     "id": 4,
     "categoria": "Decoración",
     "titulo": "Luz cálida: el secreto de un salón acogedor",
-    "imagen": "img/salon.png",
+    "imagen": "img/luzcalida.png",
+    "posicion": "center 25%",
     "descripcion": "Cómo la iluminación transforma por completo una habitación.",
     "contenido": "La iluminación es el elemento más infravalorado de la decoración. Una misma habitación puede parecer fría y apagada o cálida y envolvente solo con cambiar las bombillas y la posición de las lámparas.\n\nLa regla básica es olvidarse de la luz central única. Es mejor repartir varios puntos de luz a distintas alturas: una lámpara de pie junto al sofá, un flexo sobre la mesa auxiliar y alguna vela o luz pequeña en la estantería.\n\nElige bombillas de tono cálido, alrededor de 2700 kelvin, y añade reguladores de intensidad si puedes. Por la noche, bajar la luz es la forma más sencilla de preparar la casa para descansar."
   },
   {
     "id": 5,
     "categoria": "Moda",
-    "titulo": "Qué regalar si no tienes idea",
+    "titulo": "¿Hay límites entre la moda y la edad?",
     "imagen": "img/moda_edad.jpeg",
-    "descripcion": "Una prenda atemporal que se reinventa cada invierno.",
+    "posicion": "center 25%",
+    "descripcion": "El edadismo no es tendencia.",
     "contenido": "Cumplir años no significa renunciar al estilo, sino descubrir nuevas formas de expresarlo.\n\n¿Por qué seguimos pensando que hay prendas que debemos dejar de utilizar a partir de cierta edad? Expresiones como «eso ya no es para mí» o «a mis años no me voy a poner eso» reflejan unos estereotipos que cada vez más mujeres se atreven a romper.\n\nLa moda no debería entender de edades, sino de personalidad, libertad y autenticidad. Cumplir años no implica renunciar a las tendencias, a los colores atrevidos ni a experimentar con nuestro propio estilo.\n\nCarmen Dell’Orefice es uno de los grandes referentes de la belleza sin edad. A lo largo de su trayectoria ha posado para prestigiosos fotógrafos como Richard Avedon, Irving Penn y Horst. Su inconfundible cabello blanco, su elegancia y su personalidad la han convertido en un icono de la moda.\n\nSu figura nos recuerda que la belleza no es exclusiva de la juventud y que el estilo puede evolucionar, reinventarse y enriquecerse con el paso del tiempo.\n\nPorque vestir bien no consiste en vestir acorde a nuestra edad, sino acorde a quienes somos.\n\nLa edad cambia. El estilo evoluciona. La actitud permanece."
   },
   {
     "id": 6,
     "categoria": "Lifestyle",
     "titulo": "Rituales de la mañana para empezar con calma",
-    "imagen": "img/yoga2.png",
+    "imagen": "img/yoga.png",
+    "posicion": "center 25%",
     "descripcion": "Pequeños hábitos que cambian el tono de todo el día.",
     "contenido": "La forma en que empiezas la mañana condiciona buena parte del día. No hace falta levantarse a las cinco ni seguir una rutina complicada: bastan unos minutos dedicados a ti antes de que empiece el ruido.\n\nPuedes probar a abrir la ventana nada más despertar, beber un vaso de agua, estirar el cuerpo con suavidad o escribir tres líneas en una libreta. Lo importante es elegir gestos sencillos que de verdad te apetezca repetir.\n\nDeja el móvil fuera del dormitorio si puedes. Ganar media hora sin pantallas por la mañana es uno de los cambios más sencillos y con mejores resultados."
   }

@@ -18,7 +18,7 @@
         <!-- Google Fonts -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
 
         <link rel="stylesheet" href="css/styles.css">
 
@@ -57,46 +57,42 @@
 
         <main>
 
-    <!-- Hero  -->
     <section id="inicio" class="hero">
-
-        <!-- Página izquierda -->
-        <div class="hero__pagina">
-            <div class="hero__cabecera">
-            <span>Nº 05</span>
-            <span>Tendencias</span>
-            </div>
-
-            <h1 class="hero__titulo">“Donde la moda <em>se encuentra con la arquitectura</em>”</h1>
-
-            <div class="hero__texto">
+    <!-- Página izquierda -->
+    <div class="hero__pagina">
+        <div class="hero__cabecera"><span>Nº 05</span><span>Tendencias</span></div>
+        <p class="hero__kicker">El arte de vestir</p>
+        <h1 class="hero__titulo">“Donde la moda <em>se encuentra con la arquitectura</em>”</h1>
+        <div class="hero__texto">
             <h2>Volúmenes, estructuras, tendencias</h2>
             <p>Una selección de conjuntos, hábitos y espacios para comprender la temporada.</p>
+        </div>
+        <div class="hero__inferior">
+            <div class="hero__lema">
+                <p class="hero__cita">La belleza está en los matices.</p>
+                <span class="hero__edicion">Edición 2026</span>
             </div>
-
             <img class="hero__recorte" src="img/modeloizq.png" alt="Modelo sentada con abrigo negro">
-
-            <div class="hero__pie">
-            <span>NUANCE</span>
-            <span>28</span>
-            </div>
         </div>
-        <!-- Página derecha -->
-        <div class="hero__pagina">
-            <img class="hero__foto" src="img/modeloder.png" alt="Retrato de modelo con gafas y abrigo oscuro">
-            <div class="hero__pie">
-            <span>NUANCE</span>
-            <span>29</span>
-            </div>
-        </div>
+        <div class="hero__pie"><span>NUANCE</span><span>28</span></div>
+    </div>
 
-    </section>
+    <!-- Página derecha -->
+    <div class="hero__pagina">
+        <div class="hero__cabecera"><span>Editorial de moda</span></div>
+        <figure class="hero__figura">
+            <img class="hero__foto" src="img/modeloder.png" alt="Retrato de modelo con abrigo oscuro">
+            <figcaption>El movimiento como forma de expresión.</figcaption>
+        </figure>
+        <div class="hero__pie"><span>NUANCE</span><span>29</span></div>
+    </div>
+</section>
             
     <!-- Lo último -->
         <section id="noticias" class="noticias">
             <div class="noticias__cabecera">
                     <h2>Lo último</h2>
-                    <a href="#noticias" id="ver-todas">Ver todas las noticias →</a>
+                    <a href="#" id="ver-todas">Ver todas las noticias →</a>
             </div>
             <div class="filtros">
                     <button class="filtro activo" data-cat="Todas">Todas</button>
@@ -116,7 +112,8 @@
         <section id="sobrenosotros" class="sobrenosotros">
                 <div class="sobrenosotros__texto">
                     <h2> About us</h2>
-                    <p> Nuance es una revista de moda, que recoge las tendencias de alta costura, lo más viral de redes para que no te pierdas nada sobre moda.</p>
+                    <p> Nuance es tu rincón digital de moda, decoración y estilo de vida. Reunimos lo mejor de la alta costura, las ideas para habitar tus espacios y lo más comentado en redes para que no te pierdas nada de lo que marca la temporada.</p>
+                        
                 </div>
 
         </section>
@@ -126,7 +123,7 @@
                
                 <div class="newsletter__texto">
                     <h2>Nuance Weekly</h2>
-                    <p>Nuance es una revista digital de moda, decoración y estilo de vida. Reunimos las tendencias de la alta costura y lo más comentado en redes para que no te pierdas nada de lo que marca la temporada.</p>
+                    <p>Cada semana, una selección cuidada de moda, espacios e inspiración visual, sin saturarte para empezar la semana con buen ojo.</p>
                 </div>
                 
                 <form>
