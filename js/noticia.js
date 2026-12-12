@@ -15,6 +15,7 @@ $(function () {
         $('#descripcion-noticia').text(n.descripcion);
         $('#imagen-noticia').attr({ src: n.imagen, alt: n.titulo }).css('object-position', n.posicion || 'center');
         $('#contenido-noticia').text(n.contenido);
+        
 
         const rel = noticias.filter(x => x.categoria === n.categoria && x.id !== n.id);
         if (rel.length) {
