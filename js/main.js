@@ -51,7 +51,7 @@ $(function () {
 
         const visibles = mostrarTodas ? filtradas : filtradas.slice(0, 3);
         $('#ver-todas')
-            .toggle(filtradas.length > 3)
+            .toggle(filtradas.length > 3 && !texto)
             .text(mostrarTodas ? 'Ver menos ↑' : 'Ver todas las noticias →');
         const html = visibles.map(({ id, imagen, categoria: cat, titulo, descripcion }) => `
             <article class="tarjeta">
@@ -83,11 +83,23 @@ $(function () {
         actualizarVista();
     });
 
-    $('#btn-buscar').on('click', () => {
-        $('#buscador').slideToggle(200, function () {
-            if ($(this).is(':visible')) $(this).trigger('focus');
-        });
+    function abrirBuscador() {
+    $('html, body').animate({ scrollTop: $('#noticias').offset().top - 10 }, 400);
+    $('#buscador').slideDown(200, function () { $(this).trigger('focus'); });
+}
+
+    $('#btn-buscar').on('click', function () {
+        if ($('#buscador').is(':visible')) {
+            $('#buscador').slideUp(200).val('');
+            texto = '';
+            actualizarVista();
+        } else {
+            abrirBuscador();
+        }
     });
+
+    // Si llegas desde la página de una noticia con la lupa
+    if (new URLSearchParams(location.search).get('buscar')) abrirBuscador();
 
     $('#buscador').on('input', function () {
         texto = $(this).val().toLowerCase().trim();
