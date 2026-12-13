@@ -1,7 +1,4 @@
-/* =================================
-   1. VARIABLES DE DISEÑO
-   Solo 2 tipografías: Playfair Display (títulos) e Inter (texto)
-   ================================= */
+/* 1. VARIABLES DE DISEÑO */
 :root {
     --crema: #f5f0e9;
     --rosa: #eedad9;
@@ -15,9 +12,7 @@
 }
 
 
-/* =================================
-   2. ESTILOS GENERALES
-   ================================= */
+/* 2. ESTILOS GENERALES  */
 * {
     margin: 0;
     padding: 0;
@@ -47,9 +42,7 @@ img {
 }
 
 
-/* =================================
-   3. CABECERA Y LOGOTIPO
-   ================================= */
+/* 3. CABECERA Y LOGOTIPO*/
 
 /* Logotipo NA */
 img.logo {
@@ -88,7 +81,7 @@ a.logo {
     padding: 0 40px;
 }
 
-/* Botones de menú y búsqueda (el menú se ve en todos los tamaños) */
+/* Botones de menú y búsqueda */
 .btn-menu,
 .btn-buscar {
     background: none;
@@ -105,7 +98,7 @@ a.logo {
     color: var(--burdeos);
 }
 
-/* Buscador (se despliega con jQuery) */
+
 .buscador {
     display: none;
     width: 100%;
@@ -119,11 +112,7 @@ a.logo {
 }
 
 
-/* =================================
-   4. MENÚ DE NAVEGACIÓN
-   Cerrado por defecto en todos los tamaños.
-   Se abre con el botón ☰ (js/menu.js añade la clase "abierto")
-   ================================= */
+/* 4. MENÚ DE NAVEGACIÓN Cerrado por defecto en todos los tamaños. */
 .menu {
     display: none;
     justify-content: space-evenly;
@@ -162,9 +151,7 @@ a.logo {
 }
 
 
-/* =================================
-   5. HERO - REVISTA ABIERTA
-   ================================= */
+/*5. HERO - REVISTA ABIERTA */
 .hero {
     position: relative;
     display: grid;
@@ -180,7 +167,7 @@ a.logo {
         0 24px 30px -10px rgba(0, 0, 0, 0.35);
 }
 
-/* Pliegue central: va POR ENCIMA de las fotos, así nunca queda tapado */
+/* Pliegue central: va POR ENCIMA de las fotos */
 .hero::after {
     content: "";
     position: absolute;
@@ -217,7 +204,7 @@ a.logo {
 
 }
 
-/* Etiquetas pequeñas: Nº, Tendencias, NUANCE, página... */
+
 .hero__cabecera,
 .hero__pie {
     display: flex;
@@ -282,7 +269,7 @@ a.logo {
     margin-top: 24px;
 }
 
-/* Parte baja: lema a la izquierda y foto recortada a la derecha */
+
 .hero__inferior {
     display: flex;
     justify-content: space-between;
@@ -310,7 +297,7 @@ a.logo {
     text-transform: uppercase;
 }
 
-/* La foto recortada queda dentro del margen de la página: no toca el pliegue */
+
 .hero__recorte {
     width: 42%;
     max-width: 220px;
@@ -319,9 +306,6 @@ a.logo {
     filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.25));
 }
 
-/* Página derecha.
-   Las fotos recortadas (PNG con fondo transparente) se ajustan con "contain"
-   y llevan sombra que sigue la silueta (drop-shadow), no un rectángulo */
 .hero__figura {
     display: flex;
     flex-direction: column;
@@ -348,9 +332,7 @@ a.logo {
 }
 
 
-/* =================================
-   6. SECCIÓN LO ÚLTIMO
-   ================================= */
+/* 6. SECCIÓN LO ÚLTIMO */
 .noticias {
     max-width: 1200px;
     margin: 40px auto;
@@ -467,9 +449,7 @@ a.logo {
 }
 
 
-/* =================================
-   7. SOBRE NOSOTROS
-   ================================= */
+/* 7. SOBRE NOSOTROS */
 .sobrenosotros {
     max-width: 1120px;
     margin: 64px auto;
@@ -504,9 +484,7 @@ a.logo {
 }
 
 
-/* =================================
-   8. NEWSLETTER
-   ================================= */
+/*  8. NEWSLETTER */
 .newsletter {
     display: flex;
     flex-wrap: wrap;
@@ -584,9 +562,7 @@ a.logo {
 }
 
 
-/* =================================
-   9. PÁGINA DE NOTICIA INDIVIDUAL
-   ================================= */
+/* 9. PÁGINA DE NOTICIA INDIVIDUAL*/
 .pagina-noticia {
     max-width: 1100px;
     margin: 40px auto;
@@ -650,7 +626,7 @@ a.logo {
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
 }
 
-/* Texto de lectura en Inter (más cómodo que una serif en párrafos largos) */
+
 #contenido-noticia {
     max-width: 720px;
     margin: 0 auto;
@@ -660,7 +636,6 @@ a.logo {
     font-family: var(--fuente-titulos);
 }
 
-/* Letra capitular */
 #contenido-noticia::first-letter {
     font-family: var(--fuente-titulos);
     font-size: 78px;
@@ -671,7 +646,6 @@ a.logo {
     margin-right: 10px;
 }
 
-/* Noticias relacionadas */
 .articulo h2 {
     max-width: 720px;
     margin: 48px auto 8px;
@@ -693,9 +667,7 @@ a.logo {
 }
 
 
-/* =================================
-   10. FOOTER
-   ================================= */
+/* 10. FOOTER */
 footer,
 .footer {
     margin-top: 40px;
@@ -708,9 +680,7 @@ footer,
 }
 
 
-/* =================================
-   11. DISEÑO RESPONSIVE
-   ================================= */
+/* 11. DISEÑO RESPONSIVE */
 
 /* Tablet */
 @media (max-width: 1000px) {
